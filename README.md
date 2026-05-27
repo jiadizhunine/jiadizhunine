@@ -2,7 +2,9 @@
 
 ### Hi, I'm jiadizhunine
 
-<a href="https://github.com/jiadizhunine">你本身就是世界的一部分</a>
+你本身就是世界的一部分
+
+*You are part of the world itself.*
 
 </div>
 
@@ -14,4 +16,3 @@
 | [suda-thesis](https://github.com/jiadizhunine/suda-thesis) | Creates Suzhou University thesis-related DOCX documents with structured scripts and formatting rules. |
 | [deeptutor](https://github.com/jiadizhunine/deeptutor) | Produces HTML advisor investigation reports from a structured academic due-diligence workflow. |
 | [imagine-cell-counter](https://github.com/jiadizhunine/imagine-cell-counter) | Experiments with image-based cell counting workflows. |
-
