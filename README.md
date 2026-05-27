@@ -14,3 +14,4 @@
 | [suda-thesis](https://github.com/jiadizhunine/suda-thesis) | Creates Suzhou University thesis-related DOCX documents with structured scripts and formatting rules. |
 | [deeptutor](https://github.com/jiadizhunine/deeptutor) | Produces HTML advisor investigation reports from a structured academic due-diligence workflow. |
 | [imagine-cell-counter](https://github.com/jiadizhunine/imagine-cell-counter) | Experiments with image-based cell counting workflows. |
+
