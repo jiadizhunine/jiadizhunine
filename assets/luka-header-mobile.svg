@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title description">
+  <title id="title">jiadizhunine</title>
+  <desc id="description">Research tools, built to be used.</desc>
+  <style>
+    .background { fill: #faf9f7; }
+    .border { fill: none; stroke: #ead9d1; }
+    .accent { fill: #c2714f; }
+    .accent-soft { fill: #f3e4de; }
+    .title { fill: #3d3929; }
+    .subtitle { fill: #645f52; }
+    .meta { fill: #8c8577; }
+  </style>
+
+  <rect class="background" x="1" y="1" width="598" height="298" rx="28" />
+  <rect class="border" x="1.5" y="1.5" width="597" height="297" rx="27.5" />
+
+  <circle class="accent-soft" cx="96" cy="150" r="51" />
+  <circle class="accent" cx="96" cy="150" r="19" />
+  <circle class="accent" cx="135" cy="109" r="5" opacity="0.55" />
+  <path class="accent" d="M96 110c4 18 18 32 36 40-18 8-32 22-36 40-4-18-18-32-36-40 18-8 32-22 36-40Z" opacity="0.18" />
+
+  <text class="title" x="174" y="132" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="600" letter-spacing="-1">jiadizhunine</text>
+  <text class="subtitle" x="176" y="177" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="400">Research tools, built to be used.</text>
+  <text class="meta" x="176" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="500" letter-spacing="0.7">EDINBURGH · AGENT SKILLS</text>
+</svg>
