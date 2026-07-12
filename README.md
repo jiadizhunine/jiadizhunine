@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/luka-header.svg" width="100%" alt="jiadizhunine — Research tools, built to be used." />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/luka-header-mobile.svg" />
+    <img src="./assets/luka-header.svg" width="100%" alt="jiadizhunine — Research tools, built to be used." />
+  </picture>
 </p>
 
 <p align="center">
